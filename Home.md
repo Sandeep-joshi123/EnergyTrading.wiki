@@ -69,20 +69,6 @@ Consumers select offers and initiate transactions directly with producers. The s
 
 ---
 
-## 🔧 Tech Stack
-
-| Layer | Technologies Used |
-|-------|-------------------|
-| **Hardware** | ESP32, Voltage & Current Sensors, Motors (for simulation) |
-| **Firmware** | Arduino IDE (ESP32 sketches for data acquisition) |
-| **Frontend** | HTML, CSS, JavaScript |
-| **Backend** | Node.js, Express.js |
-| **Database** | MongoDB / Firebase |
-| **Blockchain** | Ethereum / Hyperledger (for transaction logging) |
-| **Payment Gateway** | UPI API Integration (PhonePe, Google Pay, etc.) |
-
----
-
 ## 📲 How It Works – Step-by-Step
 
 1. **Monitoring with IoT**  
